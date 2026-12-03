@@ -97,3 +97,7 @@ Data Analytics & Data Engineering Portfolio Project
 
 ### 7. Seller Performance
 ![Seller](Dashboard%20png/Saller%20Performance.PNG)
+
+## 🏗️ Data Warehouse Architecture
+
+![Retail Data Warehouse Architecture](Dashboard%20png/Retail_Data_Warehouse_Architecture.png)
