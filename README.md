@@ -74,3 +74,26 @@ To build an industry-oriented retail data warehouse that transforms raw e-commer
 
 ## Author
 Data Analytics & Data Engineering Portfolio Project
+
+## 📊 Power BI Dashboard Preview
+
+### 1. Retail Sales Performance
+![Retail Sales](Dashboard%20png/Retail%20sales.PNG)
+
+### 2. Geographic Analysis
+![Geographic](Dashboard%20png/Geographic.PNG)
+
+### 3. Product Performance
+![Product](Dashboard%20png/Product%20performance.PNG)
+
+### 4. Customer Analysis
+![Customer](Dashboard%20png/Customer.PNG)
+
+### 5. Payment & Order Analysis
+![Payment](Dashboard%20png/Payment%20and%20order.PNG)
+
+### 6. Delivery & Logistics
+![Delivery](Dashboard%20png/Delivery.PNG)
+
+### 7. Seller Performance
+![Seller](Dashboard%20png/Saller%20Performance.PNG)
