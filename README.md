@@ -100,4 +100,4 @@ Data Analytics & Data Engineering Portfolio Project
 
 ## 🏗️ Data Warehouse Architecture
 
-![Retail Data Warehouse Architecture](Dashboard%20png/Retail_Data_Warehouse_Architecture.png)
+![Retail Data Warehouse Architecture](./Retail_Data_Warehouse_Architecture.png)
