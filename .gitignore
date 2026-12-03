@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and environment files
+.env
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local datasets
+datasets/source/
+
+# Operating system
+.DS_Store
+Thumbs.db
